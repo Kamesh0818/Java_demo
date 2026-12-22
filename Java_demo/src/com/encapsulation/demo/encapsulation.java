@@ -35,6 +35,7 @@ public class encapsulation {
 		System.out.println(e.getmail());
 		System.out.println(e.getLocation());
 		System.out.println(e.getClass());// printing class
+		System.out.println(e.getmail());
 	}
 
 }
